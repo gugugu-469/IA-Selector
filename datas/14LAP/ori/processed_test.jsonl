@@ -1,0 +1,328 @@
+{"text": "Boot time is super fast , around anywhere from 35 seconds to 1 minute .", "spo_list": [{"方面词": "Boot time", "情绪词": "fast", "类别": "POS"}]}
+{"text": "tech support would not fix the problem unless I bought your plan for $ 150 plus .", "spo_list": [{"方面词": "tech support", "情绪词": "not fix", "类别": "NEG"}]}
+{"text": "Set up was easy .", "spo_list": [{"方面词": "Set up", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Did not enjoy the new Windows 8 and touchscreen functions .", "spo_list": [{"方面词": "Windows 8", "情绪词": "not enjoy", "类别": "NEG"}, {"方面词": "touchscreen functions", "情绪词": "not enjoy", "类别": "NEG"}]}
+{"text": "Other than not being a fan of click pads ( industry standard these days ) and the lousy internal speakers , it 's hard for me to find things about this notebook I do n't like , especially considering the $ 350 price tag .", "spo_list": [{"方面词": "internal speakers", "情绪词": "lousy", "类别": "NEG"}]}
+{"text": "It 's fast , light , and simple to use .", "spo_list": [{"方面词": "use", "情绪词": "fast", "类别": "POS"}, {"方面词": "use", "情绪词": "light", "类别": "POS"}, {"方面词": "use", "情绪词": "simple", "类别": "POS"}]}
+{"text": "Works well , and I am extremely happy to be back to an apple OS .", "spo_list": [{"方面词": "Works", "情绪词": "well", "类别": "POS"}, {"方面词": "apple OS", "情绪词": "happy", "类别": "POS"}]}
+{"text": "Sure it 's not light and slim but the features make up for it 100 % .", "spo_list": [{"方面词": "features", "情绪词": "not light", "类别": "POS"}]}
+{"text": "I am pleased with the fast log on , speedy WiFi connection and the long battery life ( > 6 hrs ) .", "spo_list": [{"方面词": "log on", "情绪词": "pleased", "类别": "POS"}, {"方面词": "log on", "情绪词": "fast", "类别": "POS"}, {"方面词": "WiFi connection", "情绪词": "pleased", "类别": "POS"}, {"方面词": "WiFi connection", "情绪词": "speedy", "类别": "POS"}, {"方面词": "battery life", "情绪词": "pleased", "类别": "POS"}, {"方面词": "battery life", "情绪词": "long", "类别": "POS"}]}
+{"text": "The Apple engineers have not yet discovered the delete key .", "spo_list": [{"方面词": "delete key", "情绪词": "not yet", "类别": "NEG"}]}
+{"text": "Made interneting ( part of my business ) very difficult to maintain .", "spo_list": [{"方面词": "interneting", "情绪词": "difficult", "类别": "NEG"}]}
+{"text": "Luckily , for all of us contemplating the decision , the Mac Mini is priced just right .", "spo_list": [{"方面词": "priced", "情绪词": "right", "类别": "POS"}]}
+{"text": "Only problem that I had was that the track pad was not very good for me , I only had a problem once or twice with it , But probably my computer was a bit defective .", "spo_list": [{"方面词": "track pad", "情绪词": "not very", "类别": "NEG"}]}
+{"text": "It is super fast and has outstanding graphics .", "spo_list": [{"方面词": "graphics", "情绪词": "outstanding", "类别": "POS"}]}
+{"text": "But the mountain lion is just too slow .", "spo_list": [{"方面词": "mountain lion", "情绪词": "slow", "类别": "NEG"}]}
+{"text": "Strong build though which really adds to its durability .", "spo_list": [{"方面词": "durability", "情绪词": "Strong", "类别": "POS"}, {"方面词": "build", "情绪词": "Strong", "类别": "POS"}]}
+{"text": "The battery life is excellent -- 6-7 hours without charging .", "spo_list": [{"方面词": "battery life", "情绪词": "excellent", "类别": "POS"}]}
+{"text": "I 've had my computer for 2 weeks already and it works perfectly .", "spo_list": [{"方面词": "works", "情绪词": "perfectly", "类别": "POS"}]}
+{"text": "And I may be the only one but I am really liking Windows 8 .", "spo_list": [{"方面词": "Windows 8", "情绪词": "liking", "类别": "POS"}]}
+{"text": "The baterry is very longer .", "spo_list": [{"方面词": "baterry", "情绪词": "longer", "类别": "POS"}]}
+{"text": "Its size is ideal and the weight is acceptable .", "spo_list": [{"方面词": "size", "情绪词": "ideal", "类别": "POS"}, {"方面词": "weight", "情绪词": "acceptable", "类别": "POS"}]}
+{"text": "I can say that I am fully satisfied with the performance that the computer has supplied .", "spo_list": [{"方面词": "performance", "情绪词": "satisfied", "类别": "POS"}]}
+{"text": "It has so much more speed and the screen is very sharp .", "spo_list": [{"方面词": "speed", "情绪词": "much more", "类别": "POS"}, {"方面词": "screen", "情绪词": "sharp", "类别": "POS"}]}
+{"text": "Everything I wanted and everything I needed and the price was great !", "spo_list": [{"方面词": "price", "情绪词": "great", "类别": "POS"}]}
+{"text": "It 's not inexpensive but the Hardware performance is impressive for a computer this small .", "spo_list": [{"方面词": "Hardware performance", "情绪词": "impressive", "类别": "POS"}]}
+{"text": "This thing is awesome , everything always works , everything is always easy to set up , everything is compatible , its literally everything I could ask for .", "spo_list": [{"方面词": "works", "情绪词": "always", "类别": "POS"}, {"方面词": "set up", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Keyboard responds well to presses .", "spo_list": [{"方面词": "Keyboard", "情绪词": "responds well", "类别": "POS"}]}
+{"text": "Lastly , Windows 8 is annoying .", "spo_list": [{"方面词": "Windows 8", "情绪词": "annoying", "类别": "NEG"}]}
+{"text": "Everything is so easy and intuitive to setup or configure .", "spo_list": [{"方面词": "setup", "情绪词": "easy", "类别": "POS"}, {"方面词": "setup", "情绪词": "intuitive", "类别": "POS"}, {"方面词": "configure", "情绪词": "easy", "类别": "POS"}, {"方面词": "configure", "情绪词": "intuitive", "类别": "POS"}]}
+{"text": "Biggest complaint is Windows 8 .", "spo_list": [{"方面词": "Windows 8", "情绪词": "complaint", "类别": "NEG"}]}
+{"text": "Only 2 usb ports ... seems kind of ... limited .", "spo_list": [{"方面词": "usb ports", "情绪词": "limited", "类别": "NEG"}]}
+{"text": "It has all the expected features and more +plus a wide screen and more than roomy keyboard .", "spo_list": [{"方面词": "features", "情绪词": "expected", "类别": "POS"}, {"方面词": "screen", "情绪词": "wide", "类别": "POS"}, {"方面词": "keyboard", "情绪词": "roomy", "类别": "POS"}]}
+{"text": "Amazing Performance for anything I throw at it .", "spo_list": [{"方面词": "Performance", "情绪词": "Amazing", "类别": "POS"}]}
+{"text": "The receiver was full of superlatives for the quality and performance .", "spo_list": [{"方面词": "quality", "情绪词": "superlatives", "类别": "POS"}, {"方面词": "performance", "情绪词": "superlatives", "类别": "POS"}]}
+{"text": "I was extremely happy with the OS itself .", "spo_list": [{"方面词": "OS", "情绪词": "happy", "类别": "POS"}]}
+{"text": "The new MBP offers great portability and gives us confidence that we are not going to need to purchase a new laptop in 18 months .", "spo_list": [{"方面词": "portability", "情绪词": "great", "类别": "POS"}]}
+{"text": "The criticism has waned , and now I 'd be the first to recommend an Air for truly portable computing .", "spo_list": [{"方面词": "portable computing", "情绪词": "recommend", "类别": "POS"}, {"方面词": "portable computing", "情绪词": "truly", "类别": "POS"}]}
+{"text": "MS Office 2011 for Mac is wonderful , well worth it .", "spo_list": [{"方面词": "MS Office", "情绪词": "wonderful", "类别": "POS"}, {"方面词": "MS Office", "情绪词": "well worth", "类别": "POS"}]}
+{"text": "But the performance of Mac Mini is a huge disappointment .", "spo_list": [{"方面词": "performance", "情绪词": "disappointment", "类别": "NEG"}]}
+{"text": "They do n't just look good ; they deliver excellent performance .", "spo_list": [{"方面词": "look", "情绪词": "good", "类别": "POS"}, {"方面词": "performance", "情绪词": "excellent", "类别": "POS"}]}
+{"text": "I have had it over a year now with out a Glitch of any kind..I love the lit up keys and screen display ... this thing is Fast and clear as can be .", "spo_list": [{"方面词": "lit up", "情绪词": "love", "类别": "POS"}, {"方面词": "lit up", "情绪词": "Fast", "类别": "POS"}, {"方面词": "lit up", "情绪词": "clear", "类别": "POS"}, {"方面词": "screen display", "情绪词": "love", "类别": "POS"}, {"方面词": "screen display", "情绪词": "Fast", "类别": "POS"}, {"方面词": "screen display", "情绪词": "clear", "类别": "POS"}]}
+{"text": "The Mountain Lion OS is not hard to figure out if you are familiar with Microsoft Windows .", "spo_list": [{"方面词": "Mountain Lion", "情绪词": "not hard", "类别": "POS"}, {"方面词": "Microsoft Windows", "情绪词": "familiar", "类别": "NEU"}]}
+{"text": "However , I can refute that OSX is `` FAST '' .", "spo_list": [{"方面词": "OSX", "情绪词": "FAST", "类别": "NEG"}]}
+{"text": "Enjoy using Microsoft Office !", "spo_list": [{"方面词": "Microsoft Office", "情绪词": "Enjoy", "类别": "POS"}]}
+{"text": "Incredible graphics and brilliant colors .", "spo_list": [{"方面词": "graphics", "情绪词": "Incredible", "类别": "POS"}, {"方面词": "colors", "情绪词": "brilliant", "类别": "POS"}]}
+{"text": "Built-in apps are purely amazing .", "spo_list": [{"方面词": "Built-in apps", "情绪词": "amazing", "类别": "POS"}]}
+{"text": "From the speed to the multi touch gestures this operating system beats Windows easily .", "spo_list": [{"方面词": "operating system", "情绪词": "beats", "类别": "POS"}]}
+{"text": "I really like the size and I 'm a fan of the ACERS .", "spo_list": [{"方面词": "size", "情绪词": "like", "类别": "POS"}]}
+{"text": "I opted for the SquareTrade 3-Year Computer Accidental Protection Warranty ( $ 1500-2000 ) which also support `` accidents '' like drops and spills that are NOT covered by AppleCare .", "spo_list": [{"方面词": "SquareTrade 3-Year", "情绪词": "support", "类别": "POS"}, {"方面词": "AppleCare", "情绪词": "NOT covered", "类别": "NEG"}]}
+{"text": "It 's light and easy to transport .", "spo_list": [{"方面词": "transport", "情绪词": "light", "类别": "POS"}, {"方面词": "transport", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Once you get past learning how to use the poorly designed Windows 8 Set-Up you may feel frustrated .", "spo_list": [{"方面词": "Windows 8", "情绪词": "poorly designed", "类别": "NEG"}, {"方面词": "Windows 8", "情绪词": "frustrated", "类别": "NEG"}]}
+{"text": "The aluminum body sure makes it stand out .", "spo_list": [{"方面词": "aluminum body", "情绪词": "stand out", "类别": "POS"}]}
+{"text": "It is very easy to integrate bluetooth devices , and USB devices are recognized almost instantly .", "spo_list": [{"方面词": "integrate bluetooth", "情绪词": "easy", "类别": "POS"}, {"方面词": "USB devices", "情绪词": "instantly", "类别": "POS"}]}
+{"text": "And the fact that Apple is driving the 13 '' RMBP with the Intel4000 graphic chip seems underpowered ( to me .", "spo_list": [{"方面词": "Intel4000 graphic", "情绪词": "underpowered", "类别": "NEG"}]}
+{"text": "Apple removed the DVD drive Firewire port ( will work with adapter ) and put the SDXC slot in a silly position on the back .", "spo_list": [{"方面词": "DVD drive", "情绪词": "removed", "类别": "NEU"}, {"方面词": "SDXC slot", "情绪词": "silly", "类别": "NEG"}]}
+{"text": "The durability of the laptop will make it worth the money .", "spo_list": [{"方面词": "durability", "情绪词": "worth", "类别": "POS"}]}
+{"text": "Well designed and fast .", "spo_list": [{"方面词": "designed", "情绪词": "Well", "类别": "POS"}]}
+{"text": "But I was completely wrong , this computer is UNBELIEVABLE amazing and easy to use .", "spo_list": [{"方面词": "use", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Exactly as posted plus a great value .", "spo_list": [{"方面词": "value", "情绪词": "great", "类别": "POS"}]}
+{"text": "The specs are pretty good too .", "spo_list": [{"方面词": "specs", "情绪词": "good", "类别": "POS"}]}
+{"text": "Apple is unmatched in product quality , aesthetics , craftmanship , and customer service .", "spo_list": [{"方面词": "product quality", "情绪词": "unmatched", "类别": "POS"}, {"方面词": "aesthetics", "情绪词": "unmatched", "类别": "POS"}, {"方面词": "craftmanship", "情绪词": "unmatched", "类别": "POS"}, {"方面词": "customer service", "情绪词": "unmatched", "类别": "POS"}]}
+{"text": "It is a great size and amazing windows 8 included !", "spo_list": [{"方面词": "size", "情绪词": "great", "类别": "POS"}, {"方面词": "windows 8", "情绪词": "amazing", "类别": "POS"}]}
+{"text": "I do not like too much Windows 8 .", "spo_list": [{"方面词": "Windows 8", "情绪词": "not like", "类别": "NEG"}]}
+{"text": "Startup times are incredibly long : over two minutes .", "spo_list": [{"方面词": "Startup times", "情绪词": "long", "类别": "NEG"}]}
+{"text": "Also stunning colors and speedy", "spo_list": [{"方面词": "colors", "情绪词": "stunning", "类别": "POS"}]}
+{"text": "great price free shipping what else can i ask for ! !", "spo_list": [{"方面词": "price", "情绪词": "great", "类别": "POS"}, {"方面词": "shipping", "情绪词": "free", "类别": "POS"}]}
+{"text": "This mouse is terrific .", "spo_list": [{"方面词": "mouse", "情绪词": "terrific", "类别": "POS"}]}
+{"text": "It is really thick around the battery .", "spo_list": [{"方面词": "battery", "情绪词": "thick", "类别": "NEU"}]}
+{"text": "And windows 7 works like a charm .", "spo_list": [{"方面词": "windows 7", "情绪词": "charm", "类别": "POS"}]}
+{"text": ": ) Great product , great price , great delivery , and great service .", "spo_list": [{"方面词": "price", "情绪词": "great", "类别": "POS"}, {"方面词": "delivery", "情绪词": "great", "类别": "POS"}, {"方面词": "service", "情绪词": "great", "类别": "POS"}]}
+{"text": ": ] It arrived so fast and customer service was great .", "spo_list": [{"方面词": "customer service", "情绪词": "great", "类别": "POS"}]}
+{"text": "tried windows 8 and hated it ! ! !", "spo_list": [{"方面词": "windows 8", "情绪词": "hated", "类别": "NEG"}]}
+{"text": "Set up was a breeze .", "spo_list": [{"方面词": "Set up", "情绪词": "breeze", "类别": "POS"}]}
+{"text": "But I do NOT like Win8 .", "spo_list": [{"方面词": "Win8", "情绪词": "NOT like", "类别": "NEG"}]}
+{"text": "I had the same reasons as most PC users : the price , the overbearing restrictions of OSX and lack of support for games .", "spo_list": [{"方面词": "OSX", "情绪词": "overbearing", "类别": "NEG"}, {"方面词": "support for", "情绪词": "lack", "类别": "NEG"}]}
+{"text": "I wanted it for it 's mobility and man , this little bad boy is very nice .", "spo_list": [{"方面词": "mobility", "情绪词": "nice", "类别": "POS"}]}
+{"text": "I found the mini to be : Exceptionally easy to set up", "spo_list": [{"方面词": "set up", "情绪词": "easy", "类别": "POS"}]}
+{"text": "The sound is nice and loud ; I do n't have any problems with hearing anything .", "spo_list": [{"方面词": "sound", "情绪词": "nice", "类别": "POS"}, {"方面词": "sound", "情绪词": "loud", "类别": "POS"}]}
+{"text": "It is very slim , the track pad is very much impressed with me .", "spo_list": [{"方面词": "track pad", "情绪词": "slim", "类别": "POS"}, {"方面词": "track pad", "情绪词": "impressed", "类别": "POS"}]}
+{"text": "The settings are not user-friendly either .", "spo_list": [{"方面词": "settings", "情绪词": "not user-friendly", "类别": "NEG"}]}
+{"text": "Thank goodness for OpenOffice !", "spo_list": [{"方面词": "OpenOffice", "情绪词": "goodness", "类别": "POS"}]}
+{"text": "Awesome form factor , great battery life , wonderful UX .", "spo_list": [{"方面词": "form factor", "情绪词": "Awesome", "类别": "POS"}, {"方面词": "battery life", "情绪词": "great", "类别": "POS"}, {"方面词": "UX", "情绪词": "wonderful", "类别": "POS"}]}
+{"text": "i love the keyboard and the screen .", "spo_list": [{"方面词": "keyboard", "情绪词": "love", "类别": "POS"}, {"方面词": "screen", "情绪词": "love", "类别": "POS"}]}
+{"text": "However , there are MAJOR issues with the touchpad which render the device nearly useless .", "spo_list": [{"方面词": "touchpad", "情绪词": "issues", "类别": "NEG"}, {"方面词": "touchpad", "情绪词": "useless", "类别": "NEG"}]}
+{"text": "I 've already upgraded o Mavericks and I am impressed with everything about this computer .", "spo_list": [{"方面词": "Mavericks", "情绪词": "impressed", "类别": "POS"}]}
+{"text": "Not as fast as I would have expect for an i5 .", "spo_list": [{"方面词": "i5", "情绪词": "Not as", "类别": "NEG"}]}
+{"text": "thanks for great service and shipping !", "spo_list": [{"方面词": "service", "情绪词": "great", "类别": "POS"}, {"方面词": "shipping", "情绪词": "great", "类别": "POS"}]}
+{"text": "The performance seems quite good , and built-in applications like iPhoto work great with my phone and camera .", "spo_list": [{"方面词": "performance", "情绪词": "good", "类别": "POS"}, {"方面词": "built-in applications", "情绪词": "great", "类别": "POS"}, {"方面词": "iPhoto", "情绪词": "great", "类别": "POS"}]}
+{"text": "I did swap out the hard drive for a Samsung 830 SSD which I highly recommend .", "spo_list": [{"方面词": "Samsung 830", "情绪词": "recommend", "类别": "POS"}]}
+{"text": "Yes , that 's a good thing , but it 's made from aluminum that scratches easily .", "spo_list": [{"方面词": "aluminum", "情绪词": "scratches easily", "类别": "NEG"}]}
+{"text": "I was also informed that the components of the Mac Book were dirty .", "spo_list": [{"方面词": "components", "情绪词": "dirty", "类别": "NEG"}]}
+{"text": "the hardware problems have been so bad , i ca n't wait till it completely dies in 3 years , TOPS !", "spo_list": [{"方面词": "hardware", "情绪词": "bad", "类别": "NEG"}]}
+{"text": "It 's so nice that the battery last so long and that this machine has the snow lion !", "spo_list": [{"方面词": "battery", "情绪词": "nice", "类别": "POS"}, {"方面词": "battery", "情绪词": "long", "类别": "POS"}]}
+{"text": "it 's exactly what i wanted , and it has all the new features and whatnot .", "spo_list": [{"方面词": "features", "情绪词": "wanted", "类别": "POS"}, {"方面词": "features", "情绪词": "new", "类别": "POS"}]}
+{"text": "It feels cheap , the keyboard is not very sensitive .", "spo_list": [{"方面词": "keyboard", "情绪词": "cheap", "类别": "NEG"}, {"方面词": "keyboard", "情绪词": "not very", "类别": "NEG"}]}
+{"text": "Though please note that sometimes it crashes , and the sound quality isnt superb .", "spo_list": [{"方面词": "sound quality", "情绪词": "isnt superb", "类别": "NEG"}]}
+{"text": "It is very easy to navigate even for a novice .", "spo_list": [{"方面词": "navigate", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Does everything I need it to , has a wonderful battery life and I could n't be happier .", "spo_list": [{"方面词": "battery life", "情绪词": "wonderful", "类别": "POS"}]}
+{"text": "Great Performance and Quality .", "spo_list": [{"方面词": "Performance", "情绪词": "Great", "类别": "POS"}, {"方面词": "Quality", "情绪词": "Great", "类别": "POS"}]}
+{"text": "One more thing , this mac does NOT come with restore disks and I am not sure if you can make them direct from the mac like you can with newer PC 's , also the charging cables are made of the same cheap material as the iPhone/iPod touch cables .", "spo_list": [{"方面词": "material", "情绪词": "cheap", "类别": "NEG"}]}
+{"text": "The new os is great on my macbook pro !", "spo_list": [{"方面词": "os", "情绪词": "great", "类别": "POS"}]}
+{"text": "I have experienced no problems , works as anticipated .", "spo_list": [{"方面词": "works", "情绪词": "as anticipated", "类别": "POS"}]}
+{"text": "System is running great .", "spo_list": [{"方面词": "System", "情绪词": "great", "类别": "POS"}]}
+{"text": "Easy to customize setting and even create your own bookmarks .", "spo_list": [{"方面词": "customize setting", "情绪词": "Easy", "类别": "POS"}, {"方面词": "create your", "情绪词": "Easy", "类别": "POS"}]}
+{"text": "it has all the features that we expected and the price was good , working well so far .", "spo_list": [{"方面词": "price", "情绪词": "good", "类别": "POS"}, {"方面词": "working", "情绪词": "well", "类别": "POS"}]}
+{"text": "The new operating system makes this computer into a super iPad .", "spo_list": [{"方面词": "operating system", "情绪词": "new", "类别": "POS"}]}
+{"text": "Easy to set up and go !", "spo_list": [{"方面词": "set up", "情绪词": "Easy", "类别": "POS"}]}
+{"text": "I ca n't believe how quiet the hard drive is and how quick this thing boots up .", "spo_list": [{"方面词": "hard drive", "情绪词": "quiet", "类别": "POS"}, {"方面词": "boots up", "情绪词": "quick", "类别": "POS"}]}
+{"text": "It 's just what we were looking for and it works great .", "spo_list": [{"方面词": "works", "情绪词": "great", "类别": "POS"}]}
+{"text": "It 's so quick and responsive that it makes working / surfing on a computer so much more pleasurable !", "spo_list": [{"方面词": "working", "情绪词": "pleasurable", "类别": "POS"}, {"方面词": "surfing", "情绪词": "pleasurable", "类别": "POS"}]}
+{"text": "It works fine , and all the software seems to run pretty well .", "spo_list": [{"方面词": "works", "情绪词": "fine", "类别": "POS"}, {"方面词": "software", "情绪词": "well", "类别": "POS"}]}
+{"text": "I wanted a computer that was quite , fast , and that had overall great performance .", "spo_list": [{"方面词": "performance", "情绪词": "great", "类别": "NEU"}]}
+{"text": "Harddrive was in poor condition , had to replace it .", "spo_list": [{"方面词": "Harddrive", "情绪词": "poor", "类别": "NEG"}]}
+{"text": "The on/off switch is a bit obscure in the rear corner .", "spo_list": [{"方面词": "on/off switch", "情绪词": "obscure", "类别": "NEG"}]}
+{"text": "My only complaint is the total lack of instructions that come with the mac mini .", "spo_list": [{"方面词": "instructions", "情绪词": "lack", "类别": "NEG"}]}
+{"text": "The only task that this computer would not be good enough for would be gaming , otherwise the integrated Intel 4000 graphics work well for other tasks .", "spo_list": [{"方面词": "gaming", "情绪词": "not be", "类别": "NEG"}]}
+{"text": "I use it mostly for content creation ( Audio , video , photo editing ) and its reliable .", "spo_list": [{"方面词": "Audio", "情绪词": "reliable", "类别": "POS"}, {"方面词": "video", "情绪词": "reliable", "类别": "POS"}, {"方面词": "photo editing", "情绪词": "reliable", "类别": "POS"}]}
+{"text": "Screen is bright and gorgeous .", "spo_list": [{"方面词": "Screen", "情绪词": "bright", "类别": "POS"}, {"方面词": "Screen", "情绪词": "gorgeous", "类别": "POS"}]}
+{"text": "It is robust , with a friendly use as all Apple products .", "spo_list": [{"方面词": "use", "情绪词": "friendly", "类别": "POS"}]}
+{"text": "It is fast and easy to use .", "spo_list": [{"方面词": "use", "情绪词": "easy", "类别": "POS"}]}
+{"text": "And the fact that it comes with an i5 processor definitely speeds things up", "spo_list": [{"方面词": "i5 processor", "情绪词": "speeds things", "类别": "POS"}]}
+{"text": "I have been PC for years but this computer is intuitive and its built in features are a great help", "spo_list": [{"方面词": "built in", "情绪词": "great help", "类别": "POS"}]}
+{"text": "Nice screen , keyboard works great !", "spo_list": [{"方面词": "screen", "情绪词": "Nice", "类别": "POS"}, {"方面词": "keyboard", "情绪词": "great", "类别": "POS"}]}
+{"text": "I was amazed at how fast the delivery was .", "spo_list": [{"方面词": "delivery", "情绪词": "amazed", "类别": "POS"}, {"方面词": "delivery", "情绪词": "fast", "类别": "POS"}]}
+{"text": "The memory was gone and it was not able to be used .", "spo_list": [{"方面词": "memory", "情绪词": "gone", "类别": "NEG"}, {"方面词": "memory", "情绪词": "not able", "类别": "NEG"}]}
+{"text": "It works great and I am so happy I bought it .", "spo_list": [{"方面词": "works", "情绪词": "great", "类别": "POS"}]}
+{"text": "I like the design and ease of use with the keyboard , plenty of ports .", "spo_list": [{"方面词": "design", "情绪词": "like", "类别": "POS"}, {"方面词": "keyboard", "情绪词": "like", "类别": "POS"}, {"方面词": "keyboard", "情绪词": "ease of", "类别": "POS"}, {"方面词": "ports", "情绪词": "plenty", "类别": "POS"}]}
+{"text": "it definitely beats my old mac and the service was great .", "spo_list": [{"方面词": "service", "情绪词": "great", "类别": "POS"}]}
+{"text": "Web browsing is very quick with Safari browser .", "spo_list": [{"方面词": "Web browsing", "情绪词": "quick", "类别": "POS"}, {"方面词": "Safari browser", "情绪词": "quick", "类别": "POS"}]}
+{"text": "I like the lighted screen at night .", "spo_list": [{"方面词": "lighted screen", "情绪词": "like", "类别": "POS"}]}
+{"text": "It is really easy to use and it is quick to start up .", "spo_list": [{"方面词": "use", "情绪词": "easy", "类别": "POS"}, {"方面词": "start up", "情绪词": "quick", "类别": "POS"}]}
+{"text": "I 've lived with the crashes and slow operation and restarts .", "spo_list": [{"方面词": "operation", "情绪词": "slow", "类别": "NEG"}]}
+{"text": "USB3 Peripherals are noticably less expensive than the ThunderBolt ones .", "spo_list": [{"方面词": "USB3 Peripherals", "情绪词": "less expensive", "类别": "POS"}]}
+{"text": "It 's fast , light , and is perfect for media editing , which is mostly why I bought it in the first place .", "spo_list": [{"方面词": "media editing", "情绪词": "perfect", "类别": "POS"}]}
+{"text": "The battery lasts as advertised ( give or take 15-20 minutes ) , and the entire user experience is very elegant .", "spo_list": [{"方面词": "user experience", "情绪词": "elegant", "类别": "POS"}]}
+{"text": "Thanks for the fast shipment and great price .", "spo_list": [{"方面词": "shipment", "情绪词": "fast", "类别": "POS"}, {"方面词": "price", "情绪词": "great", "类别": "POS"}]}
+{"text": "! Excellent performance , usability , presentation and time response .", "spo_list": [{"方面词": "performance", "情绪词": "Excellent", "类别": "POS"}, {"方面词": "usability", "情绪词": "Excellent", "类别": "POS"}, {"方面词": "presentation", "情绪词": "Excellent", "类别": "POS"}, {"方面词": "time response", "情绪词": "Excellent", "类别": "POS"}]}
+{"text": "The smaller size was a bonus because of space restrictions .", "spo_list": [{"方面词": "size", "情绪词": "smaller", "类别": "POS"}, {"方面词": "size", "情绪词": "bonus", "类别": "POS"}]}
+{"text": "I blame the Mac OS .", "spo_list": [{"方面词": "Mac OS", "情绪词": "blame", "类别": "NEG"}]}
+{"text": "I like the operating system .", "spo_list": [{"方面词": "operating system", "情绪词": "like", "类别": "POS"}]}
+{"text": "I love the form factor .", "spo_list": [{"方面词": "form factor", "情绪词": "love", "类别": "POS"}]}
+{"text": "It 's fast at loading the internet .", "spo_list": [{"方面词": "loading the", "情绪词": "fast", "类别": "POS"}]}
+{"text": "So much faster and sleeker looking .", "spo_list": [{"方面词": "looking", "情绪词": "faster", "类别": "POS"}, {"方面词": "looking", "情绪词": "sleeker", "类别": "POS"}]}
+{"text": "Unfortunately , it runs XP and Microsoft is dropping support next April .", "spo_list": [{"方面词": "XP", "情绪词": "Unfortunately", "类别": "NEU"}, {"方面词": "support", "情绪词": "Unfortunately", "类别": "NEG"}, {"方面词": "support", "情绪词": "dropping", "类别": "NEG"}]}
+{"text": "First off , I really do like my MBP ... once used to the OS it is pretty easy to get around , and the overall build is great ... eg the keyboard is one of the best to type on .", "spo_list": [{"方面词": "OS", "情绪词": "like", "类别": "POS"}, {"方面词": "OS", "情绪词": "easy", "类别": "POS"}, {"方面词": "overall build", "情绪词": "great", "类别": "POS"}, {"方面词": "keyboard", "情绪词": "best", "类别": "POS"}]}
+{"text": "It is made of such solid construction and since I have never had a Mac using my iPhone helped me get used to the system a bit .", "spo_list": [{"方面词": "construction", "情绪词": "solid", "类别": "POS"}]}
+{"text": "Very nice unibody construction .", "spo_list": [{"方面词": "unibody construction", "情绪词": "nice", "类别": "POS"}]}
+{"text": "This Macbook Pro is fast , powerful , and runs super quiet and cool .", "spo_list": [{"方面词": "runs", "情绪词": "quiet", "类别": "POS"}, {"方面词": "runs", "情绪词": "cool", "类别": "POS"}]}
+{"text": "It 's ok but does n't have a disk drive which I did n't know until after I bought it .", "spo_list": [{"方面词": "disk drive", "情绪词": "does n't", "类别": "NEU"}]}
+{"text": "There is no HDMI receptacle , nor is there an SD card slot located anywhere on the device .", "spo_list": [{"方面词": "HDMI receptacle", "情绪词": "no", "类别": "NEU"}, {"方面词": "SD card", "情绪词": "nor", "类别": "NEU"}]}
+{"text": "It came in brand new and works perfectly .", "spo_list": [{"方面词": "works", "情绪词": "perfectly", "类别": "POS"}]}
+{"text": "It should n't happen like that , I do n't have any design app open or anything .", "spo_list": [{"方面词": "design app", "情绪词": "do n't", "类别": "NEU"}]}
+{"text": "MY TRACKPAD IS NOT WORKING .", "spo_list": [{"方面词": "TRACKPAD", "情绪词": "NOT WORKING", "类别": "NEG"}]}
+{"text": "It looks and feels solid , with a flawless finish .", "spo_list": [{"方面词": "finish", "情绪词": "flawless", "类别": "POS"}, {"方面词": "looks", "情绪词": "solid", "类别": "POS"}, {"方面词": "feels", "情绪词": "solid", "类别": "POS"}]}
+{"text": "Price was higher when purchased on MAC when compared to price showing on PC when I bought this product .", "spo_list": [{"方面词": "Price", "情绪词": "higher", "类别": "NEG"}]}
+{"text": "Then the system would many times not power down without a forced power-off .", "spo_list": [{"方面词": "system", "情绪词": "not power", "类别": "NEG"}, {"方面词": "power down", "情绪词": "not", "类别": "NEG"}]}
+{"text": "The configuration is perfect for my needs .", "spo_list": [{"方面词": "configuration", "情绪词": "perfect", "类别": "POS"}]}
+{"text": "and the speakers is the worst ever .", "spo_list": [{"方面词": "speakers", "情绪词": "worst", "类别": "NEG"}]}
+{"text": "Its the best , its got the looks , super easy to use and love all you can do with the trackpad ! ..", "spo_list": [{"方面词": "use", "情绪词": "easy", "类别": "POS"}, {"方面词": "trackpad", "情绪词": "love", "类别": "POS"}]}
+{"text": "Web surfuring is smooth and seamless .", "spo_list": [{"方面词": "Web surfuring", "情绪词": "smooth", "类别": "POS"}, {"方面词": "Web surfuring", "情绪词": "seamless", "类别": "POS"}]}
+{"text": "I 'm overall pleased with the interface and the portability of this product .", "spo_list": [{"方面词": "interface", "情绪词": "pleased", "类别": "POS"}, {"方面词": "portability", "情绪词": "pleased", "类别": "POS"}]}
+{"text": "This item is a beautiful piece , it works well , it is easy to carry and handle .", "spo_list": [{"方面词": "works", "情绪词": "well", "类别": "POS"}, {"方面词": "carry", "情绪词": "easy", "类别": "POS"}, {"方面词": "handle", "情绪词": "easy", "类别": "POS"}]}
+{"text": "It was also suffering from hardware ( keyboard ) issues , relatively slow performance and shortening battery lifetime .", "spo_list": [{"方面词": "performance", "情绪词": "slow", "类别": "NEG"}, {"方面词": "battery lifetime", "情绪词": "shortening", "类别": "NEG"}, {"方面词": "hardware (", "情绪词": "suffering", "类别": "NEG"}, {"方面词": "hardware (", "情绪词": "issues", "类别": "NEG"}]}
+{"text": "Runs good and does the job , ca n't complain about that !", "spo_list": [{"方面词": "Runs", "情绪词": "good", "类别": "POS"}]}
+{"text": "It 's silent and has a very small footprint on my desk .", "spo_list": [{"方面词": "footprint", "情绪词": "small", "类别": "POS"}]}
+{"text": "The exterior is absolutely gorgeous .", "spo_list": [{"方面词": "exterior", "情绪词": "gorgeous", "类别": "POS"}]}
+{"text": "It has a very high performance , just for what I needed for .", "spo_list": [{"方面词": "performance", "情绪词": "high", "类别": "POS"}]}
+{"text": "Apple is aware of this issue and this is either old stock or a defective design involving the intel 4000 graphics chipset .", "spo_list": [{"方面词": "intel 4000", "情绪词": "defective", "类别": "NEU"}, {"方面词": "design", "情绪词": "defective", "类别": "NEU"}]}
+{"text": "I just bought the new MacBook Pro , the 13 '' model , and I ca n't believe Apple keeps making the same mistake with regard to USB ports .", "spo_list": [{"方面词": "USB ports", "情绪词": "mistake", "类别": "NEG"}]}
+{"text": "It is the perfect size and speed for me .", "spo_list": [{"方面词": "size", "情绪词": "perfect", "类别": "POS"}, {"方面词": "speed", "情绪词": "perfect", "类别": "POS"}]}
+{"text": "THE CUSTOMER SERVICE IS TERRIFIC ! !", "spo_list": [{"方面词": "CUSTOMER SERVICE", "情绪词": "TERRIFIC", "类别": "POS"}]}
+{"text": "My last laptop was a 17 '' ASUS gaming machine , which performed admirably , but having since built my own desktop and really settling into the college life , I found myself wanting something smaller and less cumbersome , not to mention that the ASUS had been slowly developing problems ever since I bought it about 4 years ago .", "spo_list": [{"方面词": "performed", "情绪词": "admirably", "类别": "POS"}]}
+{"text": "However , it did not have any scratches , ZERO battery cycle count ( pretty surprised ) , and all the hardware seemed to be working perfectly .", "spo_list": [{"方面词": "battery cycle", "情绪词": "ZERO", "类别": "POS"}, {"方面词": "battery cycle", "情绪词": "surprised", "类别": "POS"}, {"方面词": "hardware", "情绪词": "perfectly", "类别": "POS"}]}
+{"text": "And as for all the fancy finger swipes -- I just gave up and attached a mouse .", "spo_list": [{"方面词": "finger swipes", "情绪词": "fancy", "类别": "NEG"}]}
+{"text": "I needed a laptop with big storage , a nice screen and fast so I can photoshop without any problem .", "spo_list": [{"方面词": "storage", "情绪词": "big", "类别": "NEU"}, {"方面词": "screen", "情绪词": "nice", "类别": "NEU"}]}
+{"text": "I like coming back to Mac OS but this laptop is lacking in speaker quality compared to my $ 400 old HP laptop .", "spo_list": [{"方面词": "Mac OS", "情绪词": "like", "类别": "POS"}, {"方面词": "speaker quality", "情绪词": "lacking", "类别": "NEG"}]}
+{"text": "Shipped very quickly and safely .", "spo_list": [{"方面词": "Shipped", "情绪词": "quickly", "类别": "POS"}, {"方面词": "Shipped", "情绪词": "safely", "类别": "POS"}]}
+{"text": "The thunderbolt port is awesome !", "spo_list": [{"方面词": "thunderbolt port", "情绪词": "awesome", "类别": "POS"}]}
+{"text": "The performance is definitely superior to any computer I 've ever put my hands on .", "spo_list": [{"方面词": "performance", "情绪词": "superior", "类别": "POS"}]}
+{"text": "It 's great for streaming video and other entertainment uses .", "spo_list": [{"方面词": "streaming video", "情绪词": "great", "类别": "POS"}, {"方面词": "entertainment uses", "情绪词": "great", "类别": "POS"}]}
+{"text": "I like the design and its features but there are somethings I think needs to be improved .", "spo_list": [{"方面词": "design", "情绪词": "like", "类别": "POS"}, {"方面词": "features", "情绪词": "needs to", "类别": "POS"}]}
+{"text": "There were small problems with Mac office .", "spo_list": [{"方面词": "Mac office", "情绪词": "problems", "类别": "NEG"}]}
+{"text": "I ordered my 2012 mac mini after being disappointed with spec of the new 27 '' Imacs .", "spo_list": [{"方面词": "spec", "情绪词": "disappointed", "类别": "NEG"}]}
+{"text": "Its fast , easy to use and it looks great .", "spo_list": [{"方面词": "use", "情绪词": "easy", "类别": "POS"}, {"方面词": "looks", "情绪词": "great", "类别": "POS"}]}
+{"text": "Performance is much much better on the Pro , especially if you install an SSD on it .", "spo_list": [{"方面词": "Performance", "情绪词": "better", "类别": "POS"}, {"方面词": "SSD", "情绪词": "better", "类别": "POS"}]}
+{"text": "Note , however , that any existing MagSafe accessories you have will not work with the MagSafe 2 connection .", "spo_list": [{"方面词": "MagSafe accessories", "情绪词": "not work", "类别": "NEU"}, {"方面词": "MagSafe 2", "情绪词": "not work", "类别": "NEG"}]}
+{"text": "The only thing I dislike is the touchpad , alot of the times its unresponsive and does things I dont want it too , I would recommend using a mouse with it .", "spo_list": [{"方面词": "touchpad", "情绪词": "dislike", "类别": "NEG"}, {"方面词": "touchpad", "情绪词": "unresponsive", "类别": "NEG"}, {"方面词": "mouse", "情绪词": "recommend", "类别": "NEU"}]}
+{"text": "The Mac mini is about 8x smaller than my old computer which is a huge bonus and runs very quiet , actually the fans are n't audible unlike my old pc", "spo_list": [{"方面词": "runs", "情绪词": "quiet", "类别": "POS"}, {"方面词": "fans", "情绪词": "are n't", "类别": "POS"}]}
+{"text": "I thought the transition would be difficult at best and would take some time to fully familiarize myself with the new Mac ecosystem .", "spo_list": [{"方面词": "Mac ecosystem", "情绪词": "take some", "类别": "NEU"}]}
+{"text": "It 's absolutely wonderful and worth the price !", "spo_list": [{"方面词": "price", "情绪词": "wonderful", "类别": "POS"}, {"方面词": "price", "情绪词": "worth", "类别": "POS"}]}
+{"text": "I am please with the products ease of use ; out of the box ready ; appearance and functionality .", "spo_list": [{"方面词": "use", "情绪词": "please", "类别": "POS"}, {"方面词": "use", "情绪词": "ease", "类别": "POS"}, {"方面词": "appearance", "情绪词": "please", "类别": "POS"}, {"方面词": "functionality", "情绪词": "please", "类别": "POS"}]}
+{"text": "Perfect for all my graphic design classes I 'm taking this year in college : - )", "spo_list": [{"方面词": "graphic design", "情绪词": "Perfect", "类别": "POS"}]}
+{"text": "I will not be using that slot again .", "spo_list": [{"方面词": "slot", "情绪词": "not be", "类别": "NEG"}]}
+{"text": "The OS is fast and fluid , everything is organized and it 's just beautiful .", "spo_list": [{"方面词": "OS", "情绪词": "fast", "类别": "POS"}, {"方面词": "OS", "情绪词": "fluid", "类别": "POS"}, {"方面词": "OS", "情绪词": "organized", "类别": "POS"}, {"方面词": "OS", "情绪词": "beautiful", "类别": "POS"}]}
+{"text": "They are simpler to use .", "spo_list": [{"方面词": "use", "情绪词": "simpler", "类别": "POS"}]}
+{"text": "! so nice .. stable .. fast .. now i got my SSD !", "spo_list": [{"方面词": "SSD", "情绪词": "nice", "类别": "POS"}, {"方面词": "SSD", "情绪词": "stable", "类别": "POS"}, {"方面词": "SSD", "情绪词": "fast", "类别": "POS"}]}
+{"text": "I love the quick start up .", "spo_list": [{"方面词": "start up", "情绪词": "love", "类别": "POS"}]}
+{"text": "You just can not beat the functionality of an Apple device .", "spo_list": [{"方面词": "functionality", "情绪词": "can not", "类别": "POS"}]}
+{"text": "Yet my mac continues to function properly .", "spo_list": [{"方面词": "function", "情绪词": "properly", "类别": "POS"}]}
+{"text": "Graphics are much improved .", "spo_list": [{"方面词": "Graphics", "情绪词": "improved", "类别": "POS"}]}
+{"text": "Here are the things that made me confident with my purchase : Build Quality - Seriously , you ca n't beat a unibody construction .", "spo_list": [{"方面词": "Build Quality", "情绪词": "confident", "类别": "POS"}, {"方面词": "unibody construction", "情绪词": "ca n't", "类别": "POS"}]}
+{"text": "It provides much more flexibility for connectivity .", "spo_list": [{"方面词": "flexibility for", "情绪词": "more", "类别": "POS"}]}
+{"text": "Mac tutorials do help .", "spo_list": [{"方面词": "Mac tutorials", "情绪词": "help", "类别": "POS"}]}
+{"text": "The technical support was not helpful as well .", "spo_list": [{"方面词": "technical support", "情绪词": "not helpful", "类别": "NEG"}]}
+{"text": "I got the new adapter and there was no change .", "spo_list": [{"方面词": "adapter", "情绪词": "new", "类别": "NEU"}, {"方面词": "adapter", "情绪词": "no change", "类别": "NEU"}]}
+{"text": "Logic board utterly fried , cried , and laid down and died .", "spo_list": [{"方面词": "Logic board", "情绪词": "utterly fried", "类别": "POS"}, {"方面词": "Logic board", "情绪词": "cried", "类别": "POS"}, {"方面词": "Logic board", "情绪词": "laid down", "类别": "POS"}, {"方面词": "Logic board", "情绪词": "died", "类别": "POS"}]}
+{"text": "The sound was crappy even when you turn up the volume still the same results .", "spo_list": [{"方面词": "sound", "情绪词": "crappy", "类别": "NEG"}, {"方面词": "volume", "情绪词": "crappy", "类别": "NEG"}]}
+{"text": "OSX Lion is a great performer..extremely fast and reliable .", "spo_list": [{"方面词": "OSX Lion", "情绪词": "great", "类别": "POS"}, {"方面词": "OSX Lion", "情绪词": "fast", "类别": "POS"}, {"方面词": "OSX Lion", "情绪词": "reliable", "类别": "POS"}]}
+{"text": "Having heard from friends and family about how reliable a Mac product is , I never expected to have an application crash within the first month , but I did .", "spo_list": [{"方面词": "application", "情绪词": "crash", "类别": "NEG"}]}
+{"text": "The Macbook pro 's physical form is wonderful .", "spo_list": [{"方面词": "physical form", "情绪词": "wonderful", "类别": "POS"}]}
+{"text": "The Mini 's body has n't changed since late 2010- and for a good reason .", "spo_list": [{"方面词": "body", "情绪词": "has n't", "类别": "POS"}, {"方面词": "body", "情绪词": "good", "类别": "POS"}]}
+{"text": "The unibody construction really does feel lot more solid than Apple 's previous laptops .", "spo_list": [{"方面词": "unibody construction", "情绪词": "solid", "类别": "POS"}]}
+{"text": "3D rendering slows it down considerably .", "spo_list": [{"方面词": "3D rendering", "情绪词": "slows it", "类别": "NEG"}]}
+{"text": "fast , great screen , beautiful apps for a laptop ; priced at 1100 on the apple website ; amazon had it for 1098+ tax - plus i had a 10 % off coupon from amazon-cost me 998 plus tax- 1070- OTD !", "spo_list": [{"方面词": "screen", "情绪词": "fast", "类别": "POS"}, {"方面词": "screen", "情绪词": "great", "类别": "POS"}, {"方面词": "apps", "情绪词": "beautiful", "类别": "POS"}]}
+{"text": "All the ports are much needed since this is my main computer .", "spo_list": [{"方面词": "ports", "情绪词": "much needed", "类别": "NEU"}]}
+{"text": "The Like New condition of the iMac MC309LL/A on Amazon is at $ 900+ level only , and it is a Quad-Core 2.5 GHz CPU ( similar to the $ 799 Mini ) , with Radeon HD 6750M 512MB graphic card ( this mini is integrated Intel 4000 card ) , and it even comes with wireless Apple Keyboard and Mouse , all put together in neat and nice package .", "spo_list": [{"方面词": "package", "情绪词": "neat", "类别": "POS"}, {"方面词": "package", "情绪词": "nice", "类别": "POS"}]}
+{"text": "Put a cover on it and is a little better but that is my only complaint .", "spo_list": [{"方面词": "cover", "情绪词": "a little", "类别": "NEU"}, {"方面词": "cover", "情绪词": "complaint", "类别": "NEU"}]}
+{"text": "Within a few hours I was using the gestures unconsciously .", "spo_list": [{"方面词": "gestures", "情绪词": "unconsciously", "类别": "POS"}]}
+{"text": "This mac does come with an extender cable and I 'm using mine right now hoping the cable will stay nice for the many years I plan on using this mac .", "spo_list": [{"方面词": "cable", "情绪词": "nice", "类别": "POS"}]}
+{"text": "The 2.9ghz dual-core i7 chip really out does itself .", "spo_list": [{"方面词": "2.9ghz dual-core", "情绪词": "really", "类别": "POS"}]}
+{"text": "It is pretty snappy and starts up in about 30 seconds which is good enough for me .", "spo_list": [{"方面词": "starts up", "情绪词": "snappy", "类别": "POS"}, {"方面词": "starts up", "情绪词": "good", "类别": "POS"}]}
+{"text": "Not sure on Windows 8 .", "spo_list": [{"方面词": "Windows 8", "情绪词": "Not sure", "类别": "NEU"}]}
+{"text": "My one complaint is that there was no internal CD drive .", "spo_list": [{"方面词": "internal CD", "情绪词": "complaint", "类别": "NEG"}, {"方面词": "internal CD", "情绪词": "no", "类别": "NEG"}]}
+{"text": "This newer netbook has no hard drive or network lights .", "spo_list": [{"方面词": "hard drive", "情绪词": "no", "类别": "NEU"}, {"方面词": "network lights", "情绪词": "no", "类别": "NEU"}]}
+{"text": "Not too expense and has enough storage for most users and many ports .", "spo_list": [{"方面词": "storage", "情绪词": "enough", "类别": "POS"}, {"方面词": "ports", "情绪词": "enough", "类别": "POS"}]}
+{"text": "The audio volume is quite low and virtually unusable in a room with any background activity .", "spo_list": [{"方面词": "audio volume", "情绪词": "low", "类别": "NEG"}, {"方面词": "audio volume", "情绪词": "unusable", "类别": "NEG"}]}
+{"text": "It is lightweight and the perfect size to carry to class .", "spo_list": [{"方面词": "size", "情绪词": "perfect", "类别": "POS"}]}
+{"text": "The MBP is beautiful has many wonderful capabilities .", "spo_list": [{"方面词": "capabilities", "情绪词": "wonderful", "类别": "POS"}]}
+{"text": "I thought that it will be fine , if i do some settings .", "spo_list": [{"方面词": "settings", "情绪词": "fine", "类别": "NEU"}]}
+{"text": "Runs very smoothly .", "spo_list": [{"方面词": "Runs", "情绪词": "smoothly", "类别": "POS"}]}
+{"text": "Boot-up slowed significantly after all Windows updates were installed .", "spo_list": [{"方面词": "Boot-up", "情绪词": "slowed", "类别": "NEG"}, {"方面词": "Windows updates", "情绪词": "slowed", "类别": "NEG"}]}
+{"text": "It was important that it was powerful enough to do all of the tasks he needed on the internet , word processing , graphic design and gaming .", "spo_list": [{"方面词": "internet", "情绪词": "powerful", "类别": "POS"}, {"方面词": "word processing", "情绪词": "powerful", "类别": "POS"}, {"方面词": "graphic design", "情绪词": "powerful", "类别": "POS"}, {"方面词": "gaming", "情绪词": "powerful", "类别": "POS"}]}
+{"text": "I like the Mini Mac it was easy to setup and install , but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu .", "spo_list": [{"方面词": "setup", "情绪词": "like", "类别": "POS"}, {"方面词": "setup", "情绪词": "easy", "类别": "POS"}, {"方面词": "install", "情绪词": "like", "类别": "POS"}, {"方面词": "install", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Runs real quick .", "spo_list": [{"方面词": "Runs", "情绪词": "quick", "类别": "POS"}]}
+{"text": "Since the machine 's slim profile is critical to me , that was a problem .", "spo_list": [{"方面词": "profile", "情绪词": "slim", "类别": "NEG"}, {"方面词": "profile", "情绪词": "critical", "类别": "NEG"}]}
+{"text": "WiFi capability , disk drive and multiple USB ports to connect scale and printers was all that was required .", "spo_list": [{"方面词": "disk drive", "情绪词": "required", "类别": "POS"}, {"方面词": "USB ports", "情绪词": "required", "类别": "POS"}, {"方面词": "WiFi capability", "情绪词": "required", "类别": "POS"}]}
+{"text": "The SD card reader is slightly recessed and upside down ( the nail slot on the card can not be accessed ) , if this was a self ejecting slot this would not be an issue , but its not .", "spo_list": [{"方面词": "SD card", "情绪词": "recessed", "类别": "NEG"}, {"方面词": "SD card", "情绪词": "upside down", "类别": "NEG"}, {"方面词": "nail slot", "情绪词": "can not", "类别": "NEG"}, {"方面词": "slot", "情绪词": "issue", "类别": "NEG"}]}
+{"text": "Soft touch , anodized aluminum with laser cut precision and no flaws .", "spo_list": [{"方面词": "touch", "情绪词": "Soft", "类别": "POS"}, {"方面词": "anodized aluminum", "情绪词": "precision", "类别": "POS"}, {"方面词": "anodized aluminum", "情绪词": "no flaws", "类别": "POS"}]}
+{"text": "Simple details , crafted aluminium and real glass make this laptop blow away the other plastic ridden , bulky sticker filled laptops .", "spo_list": [{"方面词": "aluminium", "情绪词": "crafted", "类别": "POS"}, {"方面词": "glass", "情绪词": "blow away", "类别": "POS"}]}
+{"text": "First of all yes this is a mac and it has that nice brushed aluminum .", "spo_list": [{"方面词": "aluminum", "情绪词": "nice", "类别": "POS"}]}
+{"text": "No HDMI port .", "spo_list": [{"方面词": "HDMI port", "情绪词": "No", "类别": "NEU"}]}
+{"text": "Customization on mac is impossible .", "spo_list": [{"方面词": "Customization", "情绪词": "impossible", "类别": "NEG"}]}
+{"text": "Plus two finger clicking as a replacement for the right click button is surprisingly intuitive .", "spo_list": [{"方面词": "two finger", "情绪词": "surprisingly", "类别": "POS"}, {"方面词": "right click", "情绪词": "intuitive", "类别": "NEU"}]}
+{"text": "The SuperDrive is quiet .", "spo_list": [{"方面词": "SuperDrive", "情绪词": "quiet", "类别": "POS"}]}
+{"text": "The battery was completely dead , in fact it had grown about a quarter inch thick lump on the underside .", "spo_list": [{"方面词": "battery", "情绪词": "dead", "类别": "NEG"}]}
+{"text": "if yo like practicality this is the laptop for you .", "spo_list": [{"方面词": "practicality", "情绪词": "like", "类别": "POS"}]}
+{"text": "The OS is great .", "spo_list": [{"方面词": "OS", "情绪词": "great", "类别": "POS"}]}
+{"text": "CONS : Price is a bit ridiculous , kinda heavy .", "spo_list": [{"方面词": "Price", "情绪词": "ridiculous", "类别": "NEG"}, {"方面词": "Price", "情绪词": "heavy", "类别": "NEG"}]}
+{"text": "Which it did not have , only 3 USB 2 ports .", "spo_list": [{"方面词": "USB 2", "情绪词": "not have", "类别": "NEU"}]}
+{"text": "No startup disk was not included but that may be my fault .", "spo_list": [{"方面词": "startup disk", "情绪词": "No", "类别": "NEU"}, {"方面词": "startup disk", "情绪词": "not included", "类别": "NEU"}, {"方面词": "startup disk", "情绪词": "fault", "类别": "NEU"}]}
+{"text": "It is very fast and has everything that I need except for a word program .", "spo_list": [{"方面词": "word program", "情绪词": "except for", "类别": "NEG"}]}
+{"text": "Needs a CD/DVD drive and a bigger power switch .", "spo_list": [{"方面词": "power switch", "情绪词": "bigger", "类别": "NEG"}]}
+{"text": "My laptop with Windows 7 crashed and I did not want Windows 8 .", "spo_list": [{"方面词": "Windows 7", "情绪词": "crashed", "类别": "NEG"}, {"方面词": "Windows 8", "情绪词": "not want", "类别": "NEG"}]}
+{"text": "Easy to install also small to leave anywhere at your bedroom also very easy to configure for ADSl cable or wifi .", "spo_list": [{"方面词": "install", "情绪词": "Easy", "类别": "POS"}, {"方面词": "configure for", "情绪词": "easy", "类别": "POS"}]}
+{"text": "Nice packing .", "spo_list": [{"方面词": "packing", "情绪词": "Nice", "类别": "POS"}]}
+{"text": "I switched to this because I wanted something different , even though I miss windows .", "spo_list": [{"方面词": "windows", "情绪词": "miss", "类别": "POS"}]}
+{"text": "Apple no longer includes iDVD with the computer and furthermore , Apple does n't even offer it anymore !", "spo_list": [{"方面词": "iDVD", "情绪词": "no longer", "类别": "NEG"}]}
+{"text": "I also wanted Windows 7 , which this one has .", "spo_list": [{"方面词": "Windows 7", "情绪词": "wanted", "类别": "POS"}]}
+{"text": "At first , I feel a little bit uncomfortable in using the Mac system .", "spo_list": [{"方面词": "Mac system", "情绪词": "uncomfortable", "类别": "NEG"}]}
+{"text": "It just works out of the box and you have a lot of cool software included with the OS .", "spo_list": [{"方面词": "works", "情绪词": "out of", "类别": "POS"}, {"方面词": "software", "情绪词": "cool", "类别": "POS"}, {"方面词": "OS", "情绪词": "cool", "类别": "NEU"}]}
+{"text": "its as advertised on here ... .. it works great and is not a waste of money !", "spo_list": [{"方面词": "works", "情绪词": "great", "类别": "POS"}]}
+{"text": "Premium price for the OS more than anything else .", "spo_list": [{"方面词": "price", "情绪词": "Premium", "类别": "POS"}, {"方面词": "OS", "情绪词": "Premium", "类别": "NEU"}]}
+{"text": "I was a little concerned about the touch pad based on reviews , but I 've found it fine to work with .", "spo_list": [{"方面词": "touch pad", "情绪词": "concerned", "类别": "POS"}, {"方面词": "touch pad", "情绪词": "fine", "类别": "POS"}]}
+{"text": "However , the experience was great since the OS does not become unstable and the application will simply shutdown and reopen .", "spo_list": [{"方面词": "OS", "情绪词": "great", "类别": "POS"}, {"方面词": "OS", "情绪词": "not become", "类别": "POS"}]}
+{"text": "The battery is not as shown in the product photos .", "spo_list": [{"方面词": "battery", "情绪词": "not as", "类别": "NEG"}]}
+{"text": "Shipping was quick and product described was the product sent and so much more ...", "spo_list": [{"方面词": "Shipping", "情绪词": "quick", "类别": "POS"}]}
+{"text": "the retina display display make pictures i took years ago jaw dropping .", "spo_list": [{"方面词": "retina display", "情绪词": "dropping", "类别": "POS"}]}
+{"text": "The Mac Mini is probably the simplest example of compact computing out there .", "spo_list": [{"方面词": "compact computing", "情绪词": "simplest", "类别": "POS"}]}
+{"text": "Additionally , there is barely a ventilation system in the computer , and even the simple activity of watching videos let alone playing steam games causes the laptop to get very very hot , and in fact impossible to keep on lap .", "spo_list": [{"方面词": "ventilation system", "情绪词": "barely", "类别": "NEG"}, {"方面词": "ventilation system", "情绪词": "hot", "类别": "NEG"}, {"方面词": "watching videos", "情绪词": "simple", "类别": "NEU"}, {"方面词": "watching videos", "情绪词": "hot", "类别": "NEU"}, {"方面词": "playing steam", "情绪词": "hot", "类别": "NEU"}]}
+{"text": "Chatting with Acer support , I was advised the problem was corrupted operating system files .", "spo_list": [{"方面词": "operating system", "情绪词": "corrupted", "类别": "NEU"}]}
+{"text": "It 's been a couple weeks since the purchase and I 'm struggle with finding the correct keys ( but that was expected ) .", "spo_list": [{"方面词": "keys", "情绪词": "struggle", "类别": "NEU"}]}
+{"text": "Many people complain about the new OS , and it 's urgent for Apple to fix it asap !", "spo_list": [{"方面词": "OS", "情绪词": "complain", "类别": "NEG"}]}
+{"text": "Now that I have upgraded to Lion I am much happier about MAC OS and have just bought an iMac for office .", "spo_list": [{"方面词": "Lion", "情绪词": "upgraded", "类别": "POS"}, {"方面词": "MAC OS", "情绪词": "happier", "类别": "POS"}]}
+{"text": "User upgradeable RAM and HDD .", "spo_list": [{"方面词": "RAM", "情绪词": "upgradeable", "类别": "POS"}, {"方面词": "HDD", "情绪词": "upgradeable", "类别": "POS"}]}
+{"text": "But I wanted the Pro for the CD/DVD player .", "spo_list": [{"方面词": "CD/DVD player", "情绪词": "wanted", "类别": "POS"}]}
+{"text": "I was a little worry at first because I do n't have a lot of experience with os.x and windows has always been second nature to me after many years of using windows .", "spo_list": [{"方面词": "os.x", "情绪词": "worry", "类别": "NEU"}]}
+{"text": "With the softwares supporting the use of other OS makes it much better .", "spo_list": [{"方面词": "OS", "情绪词": "better", "类别": "NEU"}, {"方面词": "softwares", "情绪词": "better", "类别": "NEU"}]}
+{"text": "I was considering buying the Air , but in reality , this one has a more powerful performance and seems much more convenient , even though it 's about .20 inch thicker and 2 lbs heavier .", "spo_list": [{"方面词": "performance", "情绪词": "powerful", "类别": "POS"}]}
+{"text": "At home and the office it gets plugged into an external 24 '' LCD screen , so built in screen size is not terribly important .", "spo_list": [{"方面词": "built in", "情绪词": "not terribly", "类别": "NEU"}]}
+{"text": "Just beware no DVD slot so when I went to install software I had on CD I could n't .", "spo_list": [{"方面词": "DVD slot", "情绪词": "no", "类别": "NEU"}]}
+{"text": "No Cd Rom in the new version there 's no way I 'm spending that kind of money on something has less features than the older version .", "spo_list": [{"方面词": "Cd Rom", "情绪词": "No", "类别": "NEU"}, {"方面词": "features", "情绪词": "less", "类别": "NEG"}]}
+{"text": "the volume is really low to low for a laptopwas not expectin t volume to be so lowan i hate that about this computer", "spo_list": [{"方面词": "volume", "情绪词": "low", "类别": "NEG"}, {"方面词": "volume", "情绪词": "hate", "类别": "NEG"}, {"方面词": "volume", "情绪词": "low", "类别": "NEG"}, {"方面词": "volume", "情绪词": "hate", "类别": "NEG"}]}
+{"text": "and its not hard to accidentally bang it against something so i recommend getting a case to protect it .", "spo_list": [{"方面词": "case", "情绪词": "recommend", "类别": "NEU"}]}
+{"text": "I got this at an amazing price from Amazon and it arrived just in time .", "spo_list": [{"方面词": "price", "情绪词": "amazing", "类别": "POS"}]}
+{"text": "Every time I log into the system after a few hours , there is this endlessly frustrating process that I have to go through .", "spo_list": [{"方面词": "log into", "情绪词": "frustrating", "类别": "NEG"}]}
+{"text": "Put a SSD and use a 21 '' LED screen , this set up is silky smooth !", "spo_list": [{"方面词": "set up", "情绪词": "silky smooth", "类别": "POS"}]}
+{"text": "The case is now slightly larger than the previous generation , but the lack of an external power supply justifies the small increase in size .", "spo_list": [{"方面词": "case", "情绪词": "larger", "类别": "NEG"}, {"方面词": "external power", "情绪词": "lack", "类别": "NEU"}]}
+{"text": "I had to buy a wireless mouse to go with it , as I am old school and hate the pad , but knew that before I bought it , now it works great , need to get adjusted to the key board , as I am used to a bigger one and pounding .", "spo_list": [{"方面词": "pad", "情绪词": "hate", "类别": "NEG"}, {"方面词": "works", "情绪词": "great", "类别": "POS"}]}
+{"text": "Has all the other features I wanted including a VGA port , HDMI , ethernet and 3 USB ports .", "spo_list": [{"方面词": "features", "情绪词": "wanted", "类别": "POS"}, {"方面词": "VGA port", "情绪词": "wanted", "类别": "NEU"}, {"方面词": "HDMI", "情绪词": "wanted", "类别": "NEU"}, {"方面词": "ethernet", "情绪词": "wanted", "类别": "NEU"}, {"方面词": "USB ports", "情绪词": "wanted", "类别": "NEU"}]}
+{"text": "The only thing I dislike about this laptop are the rubber pads found on the bottom of the computer for grip .", "spo_list": [{"方面词": "rubber pads", "情绪词": "dislike", "类别": "NEG"}]}
+{"text": "It 's a decent computer for the price and hopefully it will last a long time .", "spo_list": [{"方面词": "price", "情绪词": "decent", "类别": "NEU"}]}
+{"text": "The nicest part is the low heat output and ultra quiet operation .", "spo_list": [{"方面词": "heat output", "情绪词": "nicest", "类别": "POS"}, {"方面词": "heat output", "情绪词": "low", "类别": "POS"}, {"方面词": "operation", "情绪词": "nicest", "类别": "POS"}, {"方面词": "operation", "情绪词": "quiet", "类别": "POS"}]}
+{"text": "this Mac Mini does not have a built-in mic , and it would seem that its Mac OS 10.9 does not handle external microphones properly .", "spo_list": [{"方面词": "built-in mic", "情绪词": "not have", "类别": "NEU"}, {"方面词": "Mac OS", "情绪词": "not handle", "类别": "NEG"}]}
+{"text": "A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC .", "spo_list": [{"方面词": "features", "情绪词": "lot of", "类别": "NEU"}, {"方面词": "shortcuts", "情绪词": "lot of", "类别": "NEU"}]}
+{"text": "Was n't sure if I was going to like it much less love it so I went to a local best buy and played around with the IOS system on a Mac Pro and it was totally unique and different .", "spo_list": [{"方面词": "IOS system", "情绪词": "unique", "类别": "POS"}, {"方面词": "IOS system", "情绪词": "different", "类别": "POS"}]}
+{"text": "air has higher resolution but the fonts are small .", "spo_list": [{"方面词": "resolution", "情绪词": "higher", "类别": "POS"}, {"方面词": "fonts", "情绪词": "small", "类别": "NEG"}]}
+{"text": "working with Mac is so much easier , so many cool features .", "spo_list": [{"方面词": "working", "情绪词": "easier", "类别": "POS"}, {"方面词": "features", "情绪词": "cool", "类别": "POS"}]}
+{"text": "I like the brightness and adjustments .", "spo_list": [{"方面词": "brightness", "情绪词": "like", "类别": "POS"}, {"方面词": "adjustments", "情绪词": "like", "类别": "POS"}]}
+{"text": "I only wish this mac had a CD/DVD player built in .", "spo_list": [{"方面词": "CD/DVD player", "情绪词": "wish", "类别": "NEU"}]}
+{"text": "The only thing I miss is that my old Alienware laptop had backlit keys .", "spo_list": [{"方面词": "backlit keys", "情绪词": "miss", "类别": "NEG"}]}
+{"text": "So happy with this purchase , I just wish it came with Microsoft Word .", "spo_list": [{"方面词": "Microsoft Word", "情绪词": "wish", "类别": "NEU"}]}
+{"text": "It has enough memory and speed to run my business with all the flexibility that comes with a laptop .", "spo_list": [{"方面词": "memory", "情绪词": "enough", "类别": "POS"}, {"方面词": "speed", "情绪词": "enough", "类别": "POS"}]}
+{"text": "The battery life is excellent , the display is excellent , and downloading apps is a breeze .", "spo_list": [{"方面词": "battery life", "情绪词": "excellent", "类别": "POS"}, {"方面词": "display", "情绪词": "excellent", "类别": "POS"}, {"方面词": "downloading apps", "情绪词": "breeze", "类别": "POS"}]}
+{"text": "The screen , the software and the smoothness of the operating system .", "spo_list": [{"方面词": "operating system", "情绪词": "smoothness", "类别": "POS"}]}
+{"text": "But with this laptop , the bass is very weak and the sound comes out sounding tinny .", "spo_list": [{"方面词": "bass", "情绪词": "weak", "类别": "NEG"}, {"方面词": "sound", "情绪词": "tinny", "类别": "NEG"}]}
+{"text": "The built quality is really good , I was so Happy and excited about this Product .", "spo_list": [{"方面词": "built quality", "情绪词": "good", "类别": "POS"}, {"方面词": "built quality", "情绪词": "Happy", "类别": "POS"}, {"方面词": "built quality", "情绪词": "excited", "类别": "POS"}]}
+{"text": "I am loving the fast performance also .", "spo_list": [{"方面词": "performance", "情绪词": "loving", "类别": "POS"}, {"方面词": "performance", "情绪词": "fast", "类别": "POS"}]}
+{"text": "Further , this Mac Mini has a sloppy Bluetooth interface ( courtesy of the Mac OS ) and the range is poor .", "spo_list": [{"方面词": "Bluetooth interface", "情绪词": "sloppy", "类别": "NEG"}, {"方面词": "Mac OS", "情绪词": "courtesy", "类别": "NEG"}, {"方面词": "range", "情绪词": "poor", "类别": "NEG"}]}
+{"text": "My only gripe would be the need to add more RAM .", "spo_list": [{"方面词": "RAM", "情绪词": "gripe", "类别": "NEG"}]}
+{"text": "Fine if you have a touch screen .", "spo_list": [{"方面词": "touch screen", "情绪词": "Fine", "类别": "NEU"}]}
+{"text": "This by far beats any computer out on the market today built well , battery life AMAZING .", "spo_list": [{"方面词": "built", "情绪词": "well", "类别": "POS"}, {"方面词": "battery life", "情绪词": "AMAZING", "类别": "POS"}]}
+{"text": "The OS is easy , and offers all kinds of surprises .", "spo_list": [{"方面词": "OS", "情绪词": "easy", "类别": "POS"}, {"方面词": "OS", "情绪词": "surprises", "类别": "POS"}]}
+{"text": "A veryimportant feature is Firewire 800 which in my experience works better then USB3 ( in PC enabled with USB3 ) I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7 .", "spo_list": [{"方面词": "Firewire 800", "情绪词": "veryimportant", "类别": "POS"}, {"方面词": "Firewire 800", "情绪词": "better", "类别": "POS"}, {"方面词": "MAC OS", "情绪词": "inferior", "类别": "NEG"}]}
+{"text": "I like iTunes , the apparent security , the Mini form factor , all the nice graphics stuff .", "spo_list": [{"方面词": "iTunes", "情绪词": "like", "类别": "POS"}, {"方面词": "security", "情绪词": "apparent", "类别": "POS"}, {"方面词": "graphics stuff", "情绪词": "nice", "类别": "POS"}]}
+{"text": "After replacing the spinning hard disk with an ssd drive , my mac is just flying .", "spo_list": [{"方面词": "ssd drive", "情绪词": "flying", "类别": "POS"}]}
+{"text": "I know some people complained about HDMI issues but they released a firmware patch to address that issue .", "spo_list": [{"方面词": "HDMI", "情绪词": "complained", "类别": "NEU"}]}
+{"text": "With the needs of a professional photographer I generally need to keep up with the best specs .", "spo_list": [{"方面词": "specs", "情绪词": "best", "类别": "NEU"}]}
+{"text": "packing and everything was perfect", "spo_list": [{"方面词": "packing", "情绪词": "perfect", "类别": "POS"}]}
+{"text": "I called Toshiba where I gave them the serial number and they informed me that they were having issues with the mother boards .", "spo_list": [{"方面词": "mother boards", "情绪词": "issues", "类别": "NEU"}]}
+{"text": "I seem to be having repeat problems as the Mother Board in this one is diagnosed as faulty , related to the graphics card .", "spo_list": [{"方面词": "Mother Board", "情绪词": "faulty", "类别": "NEG"}, {"方面词": "graphics card", "情绪词": "faulty", "类别": "NEG"}]}
+{"text": "It also comes with 4G of RAM but if you 're like me you want to max that out so I immediately put 8G of RAM in her and I 've never used a computer that performs better .", "spo_list": [{"方面词": "performs", "情绪词": "better", "类别": "POS"}]}
+{"text": "This computer is also awesome for my sons virtual home schooling .", "spo_list": [{"方面词": "virtual home", "情绪词": "awesome", "类别": "POS"}]}
+{"text": "Cost is more as compared to other brands .", "spo_list": [{"方面词": "Cost", "情绪词": "more", "类别": "NEG"}]}
+{"text": "also ... - excellent operating system -- size and weight for optimal mobility -- excellent durability of the battery -- the functions provided by the trackpad is unmatched by any other brand-", "spo_list": [{"方面词": "operating system", "情绪词": "excellent", "类别": "POS"}, {"方面词": "size", "情绪词": "excellent", "类别": "POS"}, {"方面词": "weight", "情绪词": "excellent", "类别": "POS"}, {"方面词": "mobility", "情绪词": "optimal", "类别": "POS"}, {"方面词": "durability of", "情绪词": "excellent", "类别": "POS"}, {"方面词": "functions provided", "情绪词": "unmatched", "类别": "POS"}]}
+{"text": "This hardware seems to be better than the iMac in that it is n't $ 1400 and smaller .", "spo_list": [{"方面词": "hardware", "情绪词": "better", "类别": "POS"}]}
+{"text": "I 've had it for about 2 months now and found no issues with software or updates .", "spo_list": [{"方面词": "software", "情绪词": "no issues", "类别": "NEU"}, {"方面词": "updates", "情绪词": "no issues", "类别": "NEU"}]}
+{"text": "the latest version does not have a disc drive .", "spo_list": [{"方面词": "disc drive", "情绪词": "not have", "类别": "NEU"}]}
+{"text": "Screen - although some people might complain about low res which I think is ridiculous .", "spo_list": [{"方面词": "Screen", "情绪词": "complain", "类别": "POS"}, {"方面词": "Screen", "情绪词": "ridiculous", "类别": "POS"}, {"方面词": "res", "情绪词": "low", "类别": "POS"}, {"方面词": "res", "情绪词": "ridiculous", "类别": "POS"}]}

@@ -1,0 +1,147 @@
+{
+  "CONLL_allmodel_showname":{
+    "file_name": "path_of_CONLL_allmodel_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CONLL_allmodel_noname":{
+    "file_name": "path_of_CONLL_allmodel_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CONLL_opensource_showname":{
+    "file_name": "path_of_CONLL_opensource_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CONLL_opensource_noname":{
+    "file_name": "path_of_CONLL_opensource_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CONLL_closesource_showname":{
+    "file_name": "path_of_CONLL_closesource_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CONLL_closesource_noname":{
+    "file_name": "path_of_CONLL_closesource_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "14LAP_allmodel_showname":{
+    "file_name": "path_of_14LAP_allmodel_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "14LAP_allmodel_noname":{
+    "file_name": "path_of_14LAP_allmodel_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "14LAP_opensource_showname":{
+    "file_name": "path_of_14LAP_opensource_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "14LAP_opensource_noname":{
+    "file_name": "path_of_14LAP_opensource_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "14LAP_closesource_showname":{
+    "file_name": "path_of_14LAP_closesource_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "14LAP_closesource_noname":{
+    "file_name": "path_of_14LAP_closesource_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CMeIE_allmodel_showname":{
+    "file_name": "path_of_CMeIE_allmodel_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CMeIE_allmodel_noname":{
+    "file_name": "path_of_CMeIE_allmodel_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CMeIE_opensource_showname":{
+    "file_name": "path_of_CMeIE_opensource_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CMeIE_opensource_noname":{
+    "file_name": "path_of_CMeIE_opensource_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CMeIE_closesource_showname":{
+    "file_name": "path_of_CMeIE_closesource_showname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "CMeIE_closesource_noname":{
+    "file_name": "path_of_CMeIE_closesource_noname/instruction_datas.jsonl",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  }
+}
+
